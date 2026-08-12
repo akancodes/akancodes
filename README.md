@@ -1,23 +1,10 @@
-# 👋 Hi, I'm Bayram Akan  
+# 👋 Hi, I'm Bayram Akan
 
 🎓 2nd-year Electronic & Computer Engineering student  
-💡 Building things that blend **hardware**, **software**, and **design**
+🚀 Co-founder of [AKES](https://akes.co) — building apps & digital solutions
 
----
+**Tech Stack:** `C++` `Python` `Rust` `TypeScript` · `Arduino` `ESP32` `STM32` · `Fusion 360` `KiCad` `Blender` · `React` `Next.js`
 
-### 🔧 About Me  
-I'm focused on **3D modeling & printing**, **embedded systems**, **circuit design**, **programming**, and the **math & physics** behind them.  
-
-Co-founder of [AKES](https://akes.co) — building innovative **apps and digital solutions**.  
-
----
-
-### ⚙️ Tech Stack  
-**Languages:** C++, Python, Rust, TypeScript  
-**Hardware:** Arduino, ESP32, STM32  
-**Design:** Fusion 360, KiCad, Blender  
-**Web:** React, Next.js  
-
----
+I blend **hardware**, **software**, and **design** — building things from circuit boards to web apps, with the math & physics underneath.
 
 ⭐ _Always building, always learning._
