@@ -2,7 +2,7 @@
 
 Electronic & Computer Engineering student in Dublin · co-founder of [AKES](https://akes.co), where we build mobile apps.
 
-At night I make small, free tools nobody asked for → **[madeat3am.dev](https://madeat3am.dev)**
+At night I vibe code small, free tools nobody asked for → **[madeat3am.dev](https://madeat3am.dev)**
 
 ### 🌙 Made at 3am
 
